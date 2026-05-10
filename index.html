@@ -1,152 +1,607 @@
+<!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="utf-8"/>
-    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-    <title>A Light Company</title>
+
+    <!-- Meta Tags -->
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Website Title -->
+    <title>A Light Company | Smart Lighting Solutions</title>
+
+    <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet"/>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" />
+
+    <!-- Google Font -->
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" />
+
+    <!-- Internal CSS -->
     <style>
-        .hover-effect:hover {
-            transform: scale(1.05);
-            transition: transform 0.3s ease-in-out;
+
+        html{
+            scroll-behavior: smooth;
         }
+
+        body{
+            font-family: 'Roboto', sans-serif;
+        }
+
+        /* Hover Animation */
+
+        .hover-effect{
+            transition: all .3s ease-in-out;
+        }
+
+        .hover-effect:hover{
+            transform: translateY(-8px) scale(1.02);
+        }
+
+        /* Product Slider */
+
+        .slider-container{
+            scrollbar-width: none;
+        }
+
+        .slider-container::-webkit-scrollbar{
+            display: none;
+        }
+
     </style>
+
 </head>
-<body class="font-roboto bg-gray-100">
-    <!-- Navbar -->
-    <nav class="bg-white shadow-md">
-        <div class="container mx-auto px-4 py-2 flex justify-between items-center">
-            <a class="flex items-center text-2xl font-bold text-gray-800" href="#">
-                <img alt="Company logo featuring a light bulb with rays" class="h-8 w-8 mr-2" height="32" src="https://storage.googleapis.com/a1aa/image/tvDK0qb1kf1uTC2lowRyPfEXK5SeUggw94UkYNS2VPBQNoanA.jpg" width="32"/>
+
+<body class="bg-gray-100 text-gray-800">
+
+    <!-- ==================== NAVBAR ==================== -->
+
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+
+            <!-- Logo -->
+
+            <a href="#"
+                class="flex items-center text-2xl font-bold text-gray-800">
+
+                <img src="https://storage.googleapis.com/a1aa/image/tvDK0qb1kf1uTC2lowRyPfEXK5SeUggw94UkYNS2VPBQNoanA.jpg"
+                    alt="Company Logo"
+                    class="h-8 w-8 mr-2 rounded-full" />
+
                 A Light Company
+
             </a>
-            <div class="space-x-4">
-                <a class="text-gray-600 hover:text-gray-800" href="#home">Home</a>
-                <a class="text-gray-600 hover:text-gray-800" href="#about">About</a>
-                <a class="text-gray-600 hover:text-gray-800" href="#customize">Customize</a>
-                <a class="text-gray-600 hover:text-gray-800" href="#contact">Contact Us</a>
+
+            <!-- Mobile Menu Button -->
+
+            <button id="menu-btn"
+                class="md:hidden text-2xl text-gray-700">
+
+                <i class="fas fa-bars"></i>
+
+            </button>
+
+            <!-- Navbar Links -->
+
+            <div id="navbar"
+                class="hidden md:flex items-center space-x-6">
+
+                <a href="#home"
+                    class="hover:text-blue-500 transition">
+                    Home
+                </a>
+
+                <a href="#about"
+                    class="hover:text-blue-500 transition">
+                    About
+                </a>
+
+                <a href="#customize"
+                    class="hover:text-blue-500 transition">
+                    Customize
+                </a>
+
+                <a href="#features"
+                    class="hover:text-blue-500 transition">
+                    Features
+                </a>
+
+                <a href="#contact"
+                    class="hover:text-blue-500 transition">
+                    Contact
+                </a>
+
             </div>
+
         </div>
+
     </nav>
-    <!-- Home Section -->
-    <section class="container mx-auto px-4 py-8" id="home">
-        <h2 class="text-3xl font-bold text-gray-800 mb-4">Our Products</h2>
+
+    <!-- ==================== HERO SECTION ==================== -->
+
+    <section id="home"
+        class="bg-gradient-to-r from-blue-900 to-blue-600 text-white py-20">
+
+        <div class="container mx-auto px-4 text-center">
+
+            <h1 class="text-5xl font-bold mb-4">
+                Smart Lighting Solutions
+            </h1>
+
+            <p class="text-lg mb-8">
+                Brighten your home with energy-efficient and modern lighting systems.
+            </p>
+
+            <a href="#products"
+                class="bg-white text-blue-700 px-6 py-3 rounded-lg font-bold hover:bg-gray-200 transition">
+
+                Explore Products
+
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- ==================== PRODUCTS SECTION ==================== -->
+
+    <section id="products"
+        class="container mx-auto px-4 py-12">
+
+        <h2 class="text-4xl font-bold text-center mb-10">
+            Our Products
+        </h2>
+
         <!-- Product Slider -->
-        <div class="relative">
-            <div class="flex overflow-x-scroll space-x-4">
-                <div class="min-w-full hover-effect">
-                    <img alt="Modern LED light in a living room setting" class="w-full h-64 object-cover" height="400" src="https://storage.googleapis.com/a1aa/image/xS1sEnY6yTLnB5e0cLK4Jlhuh8xfeJBBmZABinv7iBR49nanA.jpg" width="800"/>
-                </div>
-                <div class="min-w-full hover-effect">
-                    <img alt="Energy-efficient light bulb in a cozy bedroom" class="w-full h-64 object-cover" height="400" src="https://storage.googleapis.com/a1aa/image/AKpAe7YIviV8R69wPuyHqor8RbcI7LAjtvg6bTGR6E8fenanA.jpg" width="800"/>
-                </div>
-                <div class="min-w-full hover-effect">
-                    <img alt="Smart light system in a modern kitchen" class="w-full h-64 object-cover" height="400" src="https://storage.googleapis.com/a1aa/image/ekjLe8v1UAkS20zZhvdgBflkBtn3QtDKH0LmJoP8j1A89nanA.jpg" width="800"/>
-                </div>
+
+        <div class="flex overflow-x-auto slider-container space-x-6 snap-x snap-mandatory pb-4">
+
+            <!-- Slider Image 1 -->
+
+            <div class="min-w-full snap-center rounded-xl overflow-hidden shadow-lg hover-effect">
+
+                <img src="https://storage.googleapis.com/a1aa/image/xS1sEnY6yTLnB5e0cLK4Jlhuh8xfeJBBmZABinv7iBR49nanA.jpg"
+                    alt="Modern LED Light"
+                    class="w-full h-96 object-cover" />
+
             </div>
+
+            <!-- Slider Image 2 -->
+
+            <div class="min-w-full snap-center rounded-xl overflow-hidden shadow-lg hover-effect">
+
+                <img src="https://storage.googleapis.com/a1aa/image/AKpAe7YIviV8R69wPuyHqor8RbcI7LAjtvg6bTGR6E8fenanA.jpg"
+                    alt="Bedroom Lighting"
+                    class="w-full h-96 object-cover" />
+
+            </div>
+
+            <!-- Slider Image 3 -->
+
+            <div class="min-w-full snap-center rounded-xl overflow-hidden shadow-lg hover-effect">
+
+                <img src="https://storage.googleapis.com/a1aa/image/ekjLe8v1UAkS20zZhvdgBflkBtn3QtDKH0LmJoP8j1A89nanA.jpg"
+                    alt="Smart Kitchen Light"
+                    class="w-full h-96 object-cover" />
+
+            </div>
+
         </div>
-        <!-- Basic Products -->
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-8">
-            <div class="bg-white p-4 shadow-md hover-effect">
-                <img alt="Compact fluorescent lamp" class="w-full h-40 object-cover mb-4" height="200" src="https://storage.googleapis.com/a1aa/image/Zby0klweKU3pcKuKCdDvlcJpC4GX8fBoJTshDVSdG3d4enanA.jpg" width="300"/>
-                <h3 class="text-xl font-bold text-gray-800">Compact Fluorescent Lamp</h3>
-                <p class="text-gray-600">Energy-efficient and long-lasting.</p>
-                <p class="text-gray-800 font-bold">₹799</p>
+
+        <!-- Product Cards -->
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-12">
+
+            <!-- Product 1 -->
+
+            <div class="bg-white rounded-xl shadow-md p-5 hover-effect">
+
+                <img src="https://storage.googleapis.com/a1aa/image/Zby0klweKU3pcKuKCdDvlcJpC4GX8fBoJTshDVSdG3d4enanA.jpg"
+                    alt="Compact Fluorescent Lamp"
+                    class="w-full h-52 object-cover rounded-lg mb-4" />
+
+                <h3 class="text-2xl font-bold mb-2">
+                    Compact Fluorescent Lamp
+                </h3>
+
+                <p class="text-gray-600 mb-3">
+                    Energy-efficient and long-lasting.
+                </p>
+
+                <p class="text-blue-700 font-bold text-xl">
+                    ₹799
+                </p>
+
             </div>
-            <div class="bg-white p-4 shadow-md hover-effect">
-                <img alt="LED Bulb" class="w-full h-40 object-cover mb-4" height="200" src="https://storage.googleapis.com/a1aa/image/K5rbsJK5aAIqL1CpcClxHYf5ueRm4GhLWdQ9fvwNO4S29nanA.jpg" width="300"/>
-                <h3 class="text-xl font-bold text-gray-800">LED Bulb</h3>
-                <p class="text-gray-600">Bright and durable with low energy consumption.</p>
-                <p class="text-gray-800 font-bold">₹649</p>
+
+            <!-- Product 2 -->
+
+            <div class="bg-white rounded-xl shadow-md p-5 hover-effect">
+
+                <img src="https://storage.googleapis.com/a1aa/image/K5rbsJK5aAIqL1CpcClxHYf5ueRm4GhLWdQ9fvwNO4S29nanA.jpg"
+                    alt="LED Bulb"
+                    class="w-full h-52 object-cover rounded-lg mb-4" />
+
+                <h3 class="text-2xl font-bold mb-2">
+                    LED Bulb
+                </h3>
+
+                <p class="text-gray-600 mb-3">
+                    Bright and durable with low energy consumption.
+                </p>
+
+                <p class="text-blue-700 font-bold text-xl">
+                    ₹649
+                </p>
+
             </div>
-            <div class="bg-white p-4 shadow-md hover-effect">
-                <img alt="Smart Light System" class="w-full h-40 object-cover mb-4" height="200" src="https://storage.googleapis.com/a1aa/image/KSASUwlTtN6oFRcf9VgOdZw3sive6O9p1cgdTRKwGfwy9nanA.jpg" width="300"/>
-                <h3 class="text-xl font-bold text-gray-800">Smart Light System</h3>
-                <p class="text-gray-600">Control your lights with your smartphone.</p>
-                <p class="text-gray-800 font-bold">₹2,299</p>
+
+            <!-- Product 3 -->
+
+            <div class="bg-white rounded-xl shadow-md p-5 hover-effect">
+
+                <img src="https://storage.googleapis.com/a1aa/image/KSASUwlTtN6oFRcf9VgOdZw3sive6O9p1cgdTRKwGfwy9nanA.jpg"
+                    alt="Smart Light System"
+                    class="w-full h-52 object-cover rounded-lg mb-4" />
+
+                <h3 class="text-2xl font-bold mb-2">
+                    Smart Light System
+                </h3>
+
+                <p class="text-gray-600 mb-3">
+                    Control your lights with your smartphone.
+                </p>
+
+                <p class="text-blue-700 font-bold text-xl">
+                    ₹2,299
+                </p>
+
             </div>
-            <div class="bg-white p-4 shadow-md hover-effect">
-                <img alt="LED Strip Lights" class="w-full h-40 object-cover mb-4" height="200" src="live.webp" width="300"/>
-                <h3 class="text-xl font-bold text-gray-800">LED Strip Lights</h3>
-                <p class="text-gray-600">Flexible and colorful lighting for any space.</p>
-                <p class="text-gray-800 font-bold">₹999</p>
+
+            <!-- Product 4 -->
+
+            <div class="bg-white rounded-xl shadow-md p-5 hover-effect">
+
+                <img src="live.webp"
+                    alt="LED Strip Lights"
+                    class="w-full h-52 object-cover rounded-lg mb-4" />
+
+                <h3 class="text-2xl font-bold mb-2">
+                    LED Strip Lights
+                </h3>
+
+                <p class="text-gray-600 mb-3">
+                    Flexible and colorful lighting for any space.
+                </p>
+
+                <p class="text-blue-700 font-bold text-xl">
+                    ₹999
+                </p>
+
             </div>
-            <div class="bg-white p-4 shadow-md hover-effect">
-                <img alt="Smart Fan" class="w-full h-40 object-cover mb-4" height="200" src="fan.jpeg" width="300"/>
-                <h3 class="text-xl font-bold text-gray-800">Smart Fan</h3>
-                <p class="text-gray-600">Energy-efficient fan with smart controls.</p>
-                <p class="text-gray-800 font-bold">₹3,799</p>
+
+            <!-- Product 5 -->
+
+            <div class="bg-white rounded-xl shadow-md p-5 hover-effect">
+
+                <img src="fan.jpeg"
+                    alt="Smart Fan"
+                    class="w-full h-52 object-cover rounded-lg mb-4" />
+
+                <h3 class="text-2xl font-bold mb-2">
+                    Smart Fan
+                </h3>
+
+                <p class="text-gray-600 mb-3">
+                    Energy-efficient fan with smart controls.
+                </p>
+
+                <p class="text-blue-700 font-bold text-xl">
+                    ₹3,799
+                </p>
+
             </div>
-            <div class="bg-white p-4 shadow-md hover-effect">
-                <img alt="Study Lamp" class="w-full h-40 object-cover mb-4" height="200" src="stu.jpg" width="300"/>
-                <h3 class="text-xl font-bold text-gray-800">Study Lamp</h3>
-                <p class="text-gray-600">Adjustable and bright lamp for study or work.</p>
-                <p class="text-gray-800 font-bold">₹1,199</p>
+
+            <!-- Product 6 -->
+
+            <div class="bg-white rounded-xl shadow-md p-5 hover-effect">
+
+                <img src="stu.jpg"
+                    alt="Study Lamp"
+                    class="w-full h-52 object-cover rounded-lg mb-4" />
+
+                <h3 class="text-2xl font-bold mb-2">
+                    Study Lamp
+                </h3>
+
+                <p class="text-gray-600 mb-3">
+                    Adjustable and bright lamp for study or work.
+                </p>
+
+                <p class="text-blue-700 font-bold text-xl">
+                    ₹1,199
+                </p>
+
             </div>
+
         </div>
+
     </section>
-    <!-- About Section -->
-    <section class="bg-white py-8" id="about">
+
+    <!-- ==================== ABOUT SECTION ==================== -->
+
+    <section id="about"
+        class="bg-white py-14">
+
+        <div class="container mx-auto px-4 text-center">
+
+            <h2 class="text-4xl font-bold mb-6">
+                About Us
+            </h2>
+
+            <p class="text-gray-600 text-lg max-w-4xl mx-auto">
+
+                At A Light Company, we are dedicated to reducing e-waste,
+                minimizing electricity wastage, and increasing the lifetime
+                of lighting products. All our products include a 2-year warranty
+                for reliability and performance.
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- ==================== CUSTOMIZE SECTION ==================== -->
+
+    <section id="customize"
+        class="container mx-auto px-4 py-14">
+
+        <h2 class="text-4xl font-bold text-center mb-10">
+            Customize Your Lighting
+        </h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+            <div class="bg-white rounded-xl shadow-md p-6 hover-effect">
+
+                <h3 class="text-2xl font-bold mb-3">
+                    Custom LED Bulbs
+                </h3>
+
+                <p class="text-gray-600">
+                    Select brightness, shape, and color combinations according to your room style.
+                </p>
+
+            </div>
+
+            <div class="bg-white rounded-xl shadow-md p-6 hover-effect">
+
+                <h3 class="text-2xl font-bold mb-3">
+                    Smart Lighting Systems
+                </h3>
+
+                <p class="text-gray-600">
+                    Integrate smart automation systems with voice and mobile controls.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==================== FEATURES SECTION ==================== -->
+
+    <section id="features"
+        class="bg-white py-14">
+
         <div class="container mx-auto px-4">
-            <h2 class="text-3xl font-bold text-gray-800 mb-4">About Us</h2>
-            <p class="text-gray-600">At A Light Company, we are dedicated to reducing e-waste, minimizing electricity wastage, and increasing the lifetime of lights. Our products come with a 2-year warranty, ensuring quality and reliability.</p>
-        </div>
-    </section>
-    <!-- Customize Section -->
-    <section class="container mx-auto px-4 py-8" id="customize">
-        <h2 class="text-3xl font-bold text-gray-800 mb-4">Customize Your Lighting</h2>
-        <p class="text-gray-600 mb-4">Choose from a variety of options to customize your lighting solutions to fit your needs.</p>
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-            <div class="bg-white p-4 shadow-md hover-effect">
-                <h3 class="text-xl font-bold text-gray-800">Custom LED Bulbs</h3>
-                <p class="text-gray-600">Select the brightness, color, and shape of your LED bulbs.</p>
-            </div>
-            <div class="bg-white p-4 shadow-md hover-effect">
-                <h3 class="text-xl font-bold text-gray-800">Smart Lighting Systems</h3>
-                <p class="text-gray-600">Integrate smart lighting systems with your home automation setup.</p>
-            </div>
-        </div>
-    </section>
-    <!-- Contact Us Section -->
-    <section class="bg-white py-8" id="contact">
-        <div class="container mx-auto px-4">
-            <h2 class="text-3xl font-bold text-gray-800 mb-4">Contact Us</h2>
-            <p class="text-gray-600 mb-4">We would love to hear from you! Please fill out the form below to get in touch with us.</p>
-            <form class="bg-gray-100 p-4 shadow-md">
-                <div class="mb-4">
-                    <label class="block text-gray-700" for="name">Name</label>
-                    <input class="w-full p-2 border border-gray-300 rounded" id="name" type="text"/>
+
+            <h2 class="text-4xl font-bold text-center mb-10">
+                Product Features
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+                <div class="bg-gray-50 rounded-xl shadow-md p-6 hover-effect">
+
+                    <i class="fas fa-bolt text-4xl text-blue-600 mb-4"></i>
+
+                    <h3 class="text-2xl font-bold mb-3">
+                        Energy Efficient
+                    </h3>
+
+                    <p class="text-gray-600">
+                        Save electricity with advanced energy-saving technology.
+                    </p>
+
                 </div>
-                <div class="mb-4">
-                    <label class="block text-gray-700" for="email">Email</label>
-                    <input class="w-full p-2 border border-gray-300 rounded" id="email" type="email"/>
+
+                <div class="bg-gray-50 rounded-xl shadow-md p-6 hover-effect">
+
+                    <i class="fas fa-clock text-4xl text-blue-600 mb-4"></i>
+
+                    <h3 class="text-2xl font-bold mb-3">
+                        Long Lifespan
+                    </h3>
+
+                    <p class="text-gray-600">
+                        Built to last much longer than traditional lighting systems.
+                    </p>
+
                 </div>
-                <div class="mb-4">
-                    <label class="block text-gray-700" for="message">Message</label>
-                    <textarea class="w-full p-2 border border-gray-300 rounded" id="message"></textarea>
+
+                <div class="bg-gray-50 rounded-xl shadow-md p-6 hover-effect">
+
+                    <i class="fas fa-leaf text-4xl text-blue-600 mb-4"></i>
+
+                    <h3 class="text-2xl font-bold mb-3">
+                        Eco Friendly
+                    </h3>
+
+                    <p class="text-gray-600">
+                        Designed to reduce e-waste and environmental impact.
+                    </p>
+
                 </div>
-                <button class="bg-blue-500 text-white px-4 py-2 rounded" type="submit">Send Message</button>
-            </form>
+
+            </div>
+
         </div>
+
     </section>
-    <!-- Features Section -->
-    <section class="container mx-auto px-4 py-8">
-        <h2 class="text-3xl font-bold text-gray-800 mb-4">Features of Our Products</h2>
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-            <div class="bg-white p-4 shadow-md hover-effect">
-                <h3 class="text-xl font-bold text-gray-800">Energy Efficiency</h3>
-                <p class="text-gray-600">Our products are designed to consume less energy, helping you save on electricity bills.</p>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+
+    <section id="contact"
+        class="container mx-auto px-4 py-14">
+
+        <h2 class="text-4xl font-bold text-center mb-10">
+            Contact Us
+        </h2>
+
+        <form class="bg-white rounded-xl shadow-lg p-8 max-w-3xl mx-auto">
+
+            <!-- Name -->
+
+            <div class="mb-6">
+
+                <label for="name"
+                    class="block mb-2 font-bold">
+
+                    Name
+
+                </label>
+
+                <input type="text"
+                    id="name"
+                    class="w-full p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
+                    placeholder="Enter your name" />
+
             </div>
-            <div class="bg-white p-4 shadow-md hover-effect">
-                <h3 class="text-xl font-bold text-gray-800">Long Lifespan</h3>
-                <p class="text-gray-600">Built to last, our lights have a longer lifespan compared to traditional lighting solutions.</p>
+
+            <!-- Email -->
+
+            <div class="mb-6">
+
+                <label for="email"
+                    class="block mb-2 font-bold">
+
+                    Email
+
+                </label>
+
+                <input type="email"
+                    id="email"
+                    class="w-full p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
+                    placeholder="Enter your email" />
+
             </div>
-            <div class="bg-white p-4 shadow-md hover-effect">
-                <h3 class="text-xl font-bold text-gray-800">Eco-Friendly</h3>
-                <p class="text-gray-600">We are committed to reducing e-waste and promoting sustainable practices.</p>
+
+            <!-- Message -->
+
+            <div class="mb-6">
+
+                <label for="message"
+                    class="block mb-2 font-bold">
+
+                    Message
+
+                </label>
+
+                <textarea id="message"
+                    rows="5"
+                    class="w-full p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
+                    placeholder="Write your message"></textarea>
+
             </div>
+
+            <!-- Button -->
+
+            <button type="submit"
+                class="bg-blue-600 hover:bg-blue-800 transition text-white px-8 py-3 rounded-lg font-bold">
+
+                Send Message
+
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+
+    <footer class="bg-gray-900 text-white py-8 mt-10">
+
+        <div class="container mx-auto px-4 text-center">
+
+            <h3 class="text-2xl font-bold">
+                A Light Company
+            </h3>
+
+            <p class="text-gray-400 mt-3">
+                Smart Lighting Solutions for Modern Homes
+            </p>
+
+            <!-- Social Icons -->
+
+            <div class="mt-5 space-x-5 text-2xl">
+
+                <a href="#"
+                    class="hover:text-blue-400 transition">
+
+                    <i class="fab fa-facebook"></i>
+
+                </a>
+
+                <a href="#"
+                    class="hover:text-pink-400 transition">
+
+                    <i class="fab fa-instagram"></i>
+
+                </a>
+
+                <a href="#"
+                    class="hover:text-blue-300 transition">
+
+                    <i class="fab fa-twitter"></i>
+
+                </a>
+
+            </div>
+
+            <p class="text-gray-500 mt-5 text-sm">
+                © 2026 A Light Company. All Rights Reserved.
+            </p>
+
         </div>
-    </section>
+
+    </footer>
+
+    <!-- ==================== JAVASCRIPT ==================== -->
+
+    <script>
+
+        // Mobile Menu Toggle
+
+        const menuBtn = document.getElementById('menu-btn');
+        const navbar = document.getElementById('navbar');
+
+        menuBtn.addEventListener('click', () => {
+
+            navbar.classList.toggle('hidden');
+
+        });
+
+    </script>
+
 </body>
+
 </html>
